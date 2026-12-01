@@ -3,3 +3,8 @@ spring:
     name: MySecondTestAppSpringBoot
 server:
   port: 8082
+logging:
+  level:
+    org.springframework.web: ERROR    #Уровень фреймворка
+    bochkarev: DEBUG #Уровень пакетов
+    service: INFO
