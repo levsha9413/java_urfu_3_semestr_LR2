@@ -26,7 +26,7 @@ public class Request {
     @NotBlank
     private String operationUid;
 
-    private Systems systemName;
+    private String systemName;
 
     @NotBlank
     private String systemTime;
@@ -45,7 +45,7 @@ public class Request {
         return "{" +
                 "uid='" + uid + '\'' +
                 ", operationUid='" + operationUid + '\'' +
-                ", systemName='" + systemName.getName() + '\'' +
+                ", systemName='" + systemName + '\'' +
                 ", systemTime='" + systemTime + '\'' +
                 ", source='" + source + '\"' +
                 ", communicationId=" + communicationId +
@@ -54,4 +54,6 @@ public class Request {
                 ", smsCode=" + smsCode +
                 '}' ;
     }
+
+
 }
